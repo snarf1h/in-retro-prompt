@@ -1,0 +1,8 @@
+{
+  "name": "in-retro-prompt",
+  "owner": { "name": "snarf1h" },
+  "metadata": { "description": "A year recap for people who use Claude, in the style of a 1995 home computer." },
+  "plugins": [
+    { "name": "in-retro-prompt", "source": "./", "description": "Type /retro-prompt to make your year recap." }
+  ]
+}

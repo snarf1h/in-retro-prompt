@@ -1,0 +1,10 @@
+{
+  "name": "in-retro-prompt",
+  "version": "1.0.0",
+  "description": "Your year with Claude, the 1995 edition: a recap of your chats and your Claude Code history as a story you can share. Runs on your computer and uploads nothing.",
+  "author": { "name": "snarf1h" },
+  "homepage": "https://snarf1h.github.io/in-retro-prompt/",
+  "repository": "https://github.com/snarf1h/in-retro-prompt",
+  "license": "MIT",
+  "skills": ["./"]
+}

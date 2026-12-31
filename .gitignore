@@ -1,0 +1,19 @@
+# Never commit anyone's real files
+*.jsonl
+*.zip
+*counts*.json
+manifest-*.json
+conversations*.json
+stats-cache.json
+in-retro-prompt-*.html
+in-retro-prompt-*.png
+/private/
+
+# Working files that aren't part of the project
+/_upstream/
+/dist/
+/looks/
+/CLAUDE.md
+/STATUS.md
+__pycache__/
+node_modules/
